@@ -3,4 +3,4 @@ honcho  is my comfort character, NOT selfshipping or anything else related to ha
 
 remaking readme later... perhaps check out my JohnReprieve repository??
 
-image made by me, use with credits :,]
+image made by me :,]
